@@ -1,5 +1,5 @@
 -- Практическая работа № 8. Вариант 1
--- ФИО: __________  Группа: __________
+
 BEGIN;
 DROP TABLE IF EXISTS lab.return_items, lab.returns, lab.return_reasons;
 CREATE TABLE lab.return_reasons (
@@ -82,3 +82,8 @@ SELECT 'returns' AS table_name, COUNT(*) FROM lab.returns
 UNION ALL SELECT 'return_items', COUNT(*) FROM lab.return_items
 UNION ALL SELECT 'return_reasons', COUNT(*) FROM lab.return_reasons;
 COMMIT;
+
+
+
+
+

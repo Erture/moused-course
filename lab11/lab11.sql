@@ -1,5 +1,5 @@
 -- Практическая работа № 11. Вариант 1 (SP)
--- ФИО: __________  Группа: __________
+
 BEGIN;
 DROP MATERIALIZED VIEW IF EXISTS lab.mv_monthly_state_sales;
 DROP VIEW IF EXISTS lab.v_order_summary;
@@ -92,3 +92,8 @@ WITH RECURSIVE descendants AS (
 SELECT root_id, COUNT(*) - 1 AS descendants_count
 FROM descendants GROUP BY root_id ORDER BY root_id;
 COMMIT;
+
+
+
+
+

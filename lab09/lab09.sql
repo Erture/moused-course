@@ -1,5 +1,5 @@
 -- Практическая работа № 9. Вариант 1
--- ФИО: __________  Группа: __________
+
 BEGIN;
 DROP TABLE IF EXISTS lab.nf_1_returns, lab.nf_1_orders,
     lab.nf_1_customers, lab.nf_1_reasons, lab.nf_1_products;
@@ -51,3 +51,8 @@ SELECT q.reason_code, q.reason_name, COUNT(r.return_id) AS references_count
 FROM lab.nf_1_reasons q LEFT JOIN lab.nf_1_returns r USING (reason_code)
 GROUP BY q.reason_code, q.reason_name;
 COMMIT;
+
+
+
+
+
